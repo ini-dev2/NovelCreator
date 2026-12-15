@@ -19,6 +19,75 @@ MonoBehaviour:
     RefIds:
     - rid: -2
       type: {class: , ns: , asm: }
+    - rid: 4208852800234848349
+      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: Unity.GraphToolkit.Editor}
+      data:
+        m_Guid:
+          m_Value0: 7413565531901041613
+          m_Value1: 2132629012800374588
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: cd9b0a909246e2663c87a8b9c99e981d
+        m_Version: 2
+        m_Position: {x: 457.78333, y: 438.01202}
+        m_Title: 
+        m_Tooltip: 
+        m_NodePreviewModel:
+          rid: -2
+        m_State: 0
+        m_InputConstantsById:
+          m_KeyList: []
+          m_ValueList: []
+        m_InputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_OutputPortInfos:
+          expandedPortsById:
+            m_KeyList: []
+            m_ValueList: 
+        m_Collapsed: 0
+        m_CurrentModeIndex: 0
+        m_ElementColor:
+          m_Color: {r: 0, g: 0, b: 0, a: 0}
+          m_HasUserColor: 0
+        m_Node:
+          rid: 4208852800234848350
+    - rid: 4208852800234848350
+      type: {class: StartNode, ns: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor, asm: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor}
+      data: 
+    - rid: 4208852800234848351
+      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
+      data:
+        m_Guid:
+          m_Value0: 40809924221737410
+          m_Value1: 1975577905569547873
+        m_HashGuid:
+          serializedVersion: 2
+          Hash: c2198cec68fc900061469557a3a96a1b
+        m_Version: 2
+        m_FromPortReference:
+          m_NodeModelGuid:
+            m_Value0: 7413565531901041613
+            m_Value1: 2132629012800374588
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: cd9b0a909246e2663c87a8b9c99e981d
+          m_UniqueId: ExecutionPort
+          m_PortDirection: 2
+          m_PortOrientation: 0
+          m_Title: 
+        m_ToPortReference:
+          m_NodeModelGuid:
+            m_Value0: 14695678129024213023
+            m_Value1: 1172116173060865146
+          m_NodeModelHashGuid:
+            serializedVersion: 2
+            Hash: 1f20f7b56589f1cb7a7cc80273314410
+          m_UniqueId: ExecutionPort
+          m_PortDirection: 1
+          m_PortOrientation: 0
+          m_Title: 
     - rid: 8271674418125078606
       type: {class: GraphModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: Unity.GraphToolkit.Editor}
       data:
@@ -30,7 +99,6 @@ MonoBehaviour:
           Hash: 25969f97a6f58a0c251706a772795a09
         m_Name: 
         m_GraphNodeModels:
-        - rid: 8271674418125078617
         - rid: 8271674418125078619
         - rid: 8271674418125078623
         - rid: 8271674418125078630
@@ -87,6 +155,7 @@ MonoBehaviour:
         - rid: 8271674418125079005
         - rid: 8271674418125079210
         - rid: 8271674418125079221
+        - rid: 4208852800234848349
         m_GraphWireModels:
         - rid: 8271674418125078656
         - rid: 8271674418125078660
@@ -114,7 +183,6 @@ MonoBehaviour:
         - rid: 8271674418125078997
         - rid: 8271674418125079007
         - rid: 8271674418125079222
-        - rid: 8271674537880584309
         - rid: 8271674537880584310
         - rid: 8271674537880584311
         - rid: 8271674537880584312
@@ -144,6 +212,7 @@ MonoBehaviour:
         - rid: 8271674537880584337
         - rid: 8271674537880584338
         - rid: 8271674537880584339
+        - rid: 4208852800234848351
         m_GraphStickyNoteModels: []
         m_GraphPlacematModels: []
         m_GraphVariableModels:
@@ -156,9 +225,9 @@ MonoBehaviour:
         m_LocalSubgraphs: []
         m_LastKnownBounds:
           serializedVersion: 2
-          x: 394
+          x: 458
           y: 422
-          width: 12092
+          width: 12028
           height: 256
         m_GraphElementMetaData:
         - m_Guid:
@@ -186,21 +255,13 @@ MonoBehaviour:
           m_Category: 1
           m_Index: 2
         - m_Guid:
-            m_Value0: 17000000330202734765
-            m_Value1: 14344879059833809683
-          m_HashGuid:
-            serializedVersion: 2
-            Hash: ade041ff3a22eceb136b55a3803f13c7
-          m_Category: 0
-          m_Index: 0
-        - m_Guid:
             m_Value0: 14695678129024213023
             m_Value1: 1172116173060865146
           m_HashGuid:
             serializedVersion: 2
             Hash: 1f20f7b56589f1cb7a7cc80273314410
           m_Category: 0
-          m_Index: 1
+          m_Index: 0
         - m_Guid:
             m_Value0: 12293071487142945935
             m_Value1: 13653834436320494871
@@ -208,7 +269,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 8f64a3d562c399aa1705e126142a7cbd
           m_Category: 0
-          m_Index: 2
+          m_Index: 1
         - m_Guid:
             m_Value0: 15146980107642647823
             m_Value1: 7595577560221324207
@@ -216,7 +277,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 0fb5f2df27e234d2af93eb448ce96869
           m_Category: 0
-          m_Index: 3
+          m_Index: 2
         - m_Guid:
             m_Value0: 17062677092664752158
             m_Value1: 5693391274794305683
@@ -224,7 +285,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 1e387af169cecaec93486c1533fd024f
           m_Category: 0
-          m_Index: 4
+          m_Index: 3
         - m_Guid:
             m_Value0: 13410081882839887935
             m_Value1: 2233877230179580159
@@ -232,7 +293,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 3fb0923b6c2e1abafff8af588153001f
           m_Category: 0
-          m_Index: 5
+          m_Index: 4
         - m_Guid:
             m_Value0: 17272765071681983304
             m_Value1: 17987398791619454289
@@ -240,7 +301,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 481361525130b5ef51a5c44fe613a0f9
           m_Category: 0
-          m_Index: 6
+          m_Index: 5
         - m_Guid:
             m_Value0: 6135182727777729080
             m_Value1: 8944838958837573918
@@ -248,7 +309,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 38ba4d712f8c24551ea9962aa473227c
           m_Category: 0
-          m_Index: 7
+          m_Index: 6
         - m_Guid:
             m_Value0: 10645080858112303510
             m_Value1: 5482079028995772216
@@ -264,7 +325,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: b991f1037c015cbd8f38a8d82228bdd8
           m_Category: 0
-          m_Index: 8
+          m_Index: 7
         - m_Guid:
             m_Value0: 10674442196367504264
             m_Value1: 13066551059729792459
@@ -280,7 +341,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 6281a4eae8a912fd99c983be0ac257f9
           m_Category: 0
-          m_Index: 9
+          m_Index: 8
         - m_Guid:
             m_Value0: 4125261641434616553
             m_Value1: 7951634372085265231
@@ -296,7 +357,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: eff6e82cee2958477b59329a339e4e3d
           m_Category: 0
-          m_Index: 10
+          m_Index: 9
         - m_Guid:
             m_Value0: 15261499353439118469
             m_Value1: 2876637240816754013
@@ -312,7 +373,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 315562425689bba2a2ef389804fa2355
           m_Category: 0
-          m_Index: 11
+          m_Index: 10
         - m_Guid:
             m_Value0: 4627199928372364547
             m_Value1: 1133517605368598499
@@ -320,7 +381,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 030559a3d11d3740e38fa5a64110bb0f
           m_Category: 0
-          m_Index: 12
+          m_Index: 11
         - m_Guid:
             m_Value0: 16756544243111043791
             m_Value1: 14808364410843256979
@@ -336,7 +397,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: b1adf04d7161b4bf1ab6c96dfc3fe8c7
           m_Category: 0
-          m_Index: 13
+          m_Index: 12
         - m_Guid:
             m_Value0: 305841691557121537
             m_Value1: 6727306433659993149
@@ -344,7 +405,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 014ec4e665913e043dfc80018f315c5d
           m_Category: 0
-          m_Index: 14
+          m_Index: 13
         - m_Guid:
             m_Value0: 7691148324105843355
             m_Value1: 10601142660748723765
@@ -360,7 +421,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 207fd655a907a1f3e6e60723c3472690
           m_Category: 0
-          m_Index: 15
+          m_Index: 14
         - m_Guid:
             m_Value0: 17637292074940008498
             m_Value1: 17166857877422932652
@@ -368,7 +429,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 32889c1eb23fc4f4ac02691d49ee3cee
           m_Category: 0
-          m_Index: 16
+          m_Index: 15
         - m_Guid:
             m_Value0: 6274773706000399483
             m_Value1: 7232474121700079237
@@ -384,7 +445,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: d3585e2893309774650452c6abd490eb
           m_Category: 0
-          m_Index: 17
+          m_Index: 16
         - m_Guid:
             m_Value0: 18050666159621588117
             m_Value1: 10670619757229253301
@@ -392,7 +453,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 95c468533cd980fab522ea4222a81594
           m_Category: 0
-          m_Index: 18
+          m_Index: 17
         - m_Guid:
             m_Value0: 18129453584069919792
             m_Value1: 11244313068811699722
@@ -408,7 +469,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c3d454c7c6eb809e60bf2b94f4c97a09
           m_Category: 0
-          m_Index: 19
+          m_Index: 18
         - m_Guid:
             m_Value0: 13610491117232017364
             m_Value1: 18139482628485378762
@@ -416,7 +477,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: d44f39458f2de2bcca723df05763bcfb
           m_Category: 0
-          m_Index: 20
+          m_Index: 19
         - m_Guid:
             m_Value0: 7614235232259160093
             m_Value1: 12403388241753346581
@@ -432,7 +493,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 8f7aae0ad3b9cdb0ec99872a275dad20
           m_Category: 0
-          m_Index: 21
+          m_Index: 20
         - m_Guid:
             m_Value0: 17702020351625347969
             m_Value1: 1012507384064633747
@@ -440,7 +501,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 81435d71b835aaf593eba1ef19260d0e
           m_Category: 0
-          m_Index: 22
+          m_Index: 21
         - m_Guid:
             m_Value0: 15031400804695721950
             m_Value1: 4135771728489533903
@@ -456,7 +517,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 51d9298cd2bb689b748c4263a55eea1b
           m_Category: 0
-          m_Index: 23
+          m_Index: 22
         - m_Guid:
             m_Value0: 15598486287128786837
             m_Value1: 16519783116902548470
@@ -464,7 +525,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 95f71c42a2f478d8f6c37821380f42e5
           m_Category: 0
-          m_Index: 24
+          m_Index: 23
         - m_Guid:
             m_Value0: 5699449484636944363
             m_Value1: 12561584267086567117
@@ -480,7 +541,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 08aa9d758c02bd2a80a0a2097dc144a4
           m_Category: 0
-          m_Index: 25
+          m_Index: 24
         - m_Guid:
             m_Value0: 7724042707244828278
             m_Value1: 12681802618452491966
@@ -488,7 +549,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 76464623eb4f316bbebe7a584ad0feaf
           m_Category: 0
-          m_Index: 26
+          m_Index: 25
         - m_Guid:
             m_Value0: 1945818111915518461
             m_Value1: 2981736933744029191
@@ -496,7 +557,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: fde93e6e43ef001b07ae797df1416129
           m_Category: 0
-          m_Index: 27
+          m_Index: 26
         - m_Guid:
             m_Value0: 15470455655690504201
             m_Value1: 1050867178096907756
@@ -512,7 +573,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 44556cfa8361bbf8b46f53ef3765e290
           m_Category: 0
-          m_Index: 28
+          m_Index: 27
         - m_Guid:
             m_Value0: 10901150120243977645
             m_Value1: 17272009707028947078
@@ -520,7 +581,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ad5d591047aa489786208f485181b2ef
           m_Category: 0
-          m_Index: 29
+          m_Index: 28
         - m_Guid:
             m_Value0: 3124369876275581037
             m_Value1: 2040622891119431544
@@ -528,7 +589,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 6d50564ed9fd5b2b784fb431b5bf511c
           m_Category: 0
-          m_Index: 30
+          m_Index: 29
         - m_Guid:
             m_Value0: 15518834921873933645
             m_Value1: 2040770696226938546
@@ -544,7 +605,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: f12d113b7a65df3b99c4b3d399948ed8
           m_Category: 0
-          m_Index: 31
+          m_Index: 30
         - m_Guid:
             m_Value0: 2245739189044886865
             m_Value1: 271580803400384193
@@ -552,7 +613,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 51bd31dde4772a1fc1be7e424dd9c403
           m_Category: 0
-          m_Index: 32
+          m_Index: 31
         - m_Guid:
             m_Value0: 2951477406572986319
             m_Value1: 10306761694289822402
@@ -568,7 +629,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 3eb246784cdab2dfd27742f3d23ff5f3
           m_Category: 0
-          m_Index: 33
+          m_Index: 32
         - m_Guid:
             m_Value0: 430950134639684096
             m_Value1: 9448822724255355989
@@ -576,7 +637,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 00ea1a3bdd0afb055514e1a834f62083
           m_Category: 0
-          m_Index: 34
+          m_Index: 33
         - m_Guid:
             m_Value0: 16390625398678575626
             m_Value1: 5602049030024242934
@@ -592,7 +653,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: f9a0351225ad257a3f1cc5fddd13d761
           m_Category: 0
-          m_Index: 35
+          m_Index: 34
         - m_Guid:
             m_Value0: 14626272620229153371
             m_Value1: 9565024314060947177
@@ -600,7 +661,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 5bd2c76c74f5facae9be939befcabd84
           m_Category: 0
-          m_Index: 36
+          m_Index: 35
         - m_Guid:
             m_Value0: 4777623896371064667
             m_Value1: 16323580997938402384
@@ -616,7 +677,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 623419d05af93e9ae10205f3360ec30a
           m_Category: 0
-          m_Index: 37
+          m_Index: 36
         - m_Guid:
             m_Value0: 4841376441416691922
             m_Value1: 5607460636401948592
@@ -624,7 +685,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: d230960639063043b057b93cbdb3d14d
           m_Category: 0
-          m_Index: 38
+          m_Index: 37
         - m_Guid:
             m_Value0: 9676425878063028155
             m_Value1: 16091327265558751104
@@ -640,7 +701,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: eec276315581e6d62095f7d0b7c1405c
           m_Category: 0
-          m_Index: 39
+          m_Index: 38
         - m_Guid:
             m_Value0: 13240188384230434799
             m_Value1: 16364112001190874018
@@ -648,7 +709,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: efe74e992f99beb7a24bb00f2a0119e3
           m_Category: 0
-          m_Index: 40
+          m_Index: 39
         - m_Guid:
             m_Value0: 8235061367454836807
             m_Value1: 17700478228583696064
@@ -664,7 +725,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 821868e00b1773201ac25976b37edcc0
           m_Category: 0
-          m_Index: 41
+          m_Index: 40
         - m_Guid:
             m_Value0: 9045213162416864033
             m_Value1: 4632214081716482338
@@ -672,7 +733,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 217b8b97720d877d22f145302aee4840
           m_Category: 0
-          m_Index: 42
+          m_Index: 41
         - m_Guid:
             m_Value0: 5910230185390436751
             m_Value1: 15459123603860679866
@@ -688,7 +749,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 20e5b86dbebedba9797e4ec3e14aae9e
           m_Category: 0
-          m_Index: 43
+          m_Index: 42
         - m_Guid:
             m_Value0: 14429193353847355253
             m_Value1: 11888438133611701293
@@ -696,7 +757,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 75b77ffbe7ca3ec82d2422b07e37fca4
           m_Category: 0
-          m_Index: 44
+          m_Index: 43
         - m_Guid:
             m_Value0: 1256081719382329045
             m_Value1: 2761688883242639489
@@ -712,7 +773,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 2cab4c47b2c5cdad8eedacdc636d8d55
           m_Category: 0
-          m_Index: 45
+          m_Index: 44
         - m_Guid:
             m_Value0: 410979489785335234
             m_Value1: 461174467146159986
@@ -720,7 +781,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c24da022ab17b4057217ba05bc6b6606
           m_Category: 0
-          m_Index: 46
+          m_Index: 45
         - m_Guid:
             m_Value0: 814854691417528359
             m_Value1: 14972760849093891735
@@ -736,7 +797,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 5d11f9bda2bbe1b81ef693ecaa85c4ff
           m_Category: 0
-          m_Index: 47
+          m_Index: 46
         - m_Guid:
             m_Value0: 3979950146645127873
             m_Value1: 3046348113672089874
@@ -744,7 +805,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c1f28b5a929f3b3712319b1978cd462a
           m_Category: 0
-          m_Index: 48
+          m_Index: 47
         - m_Guid:
             m_Value0: 5642844661167916156
             m_Value1: 6104813328524115123
@@ -760,7 +821,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 9308132a8bdc1c9e1372aa9c03fecdc4
           m_Category: 0
-          m_Index: 49
+          m_Index: 48
         - m_Guid:
             m_Value0: 12578598313400039562
             m_Value1: 5017029036514078734
@@ -768,7 +829,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 8a788992852890ae0ef03dcd5311a045
           m_Category: 0
-          m_Index: 50
+          m_Index: 49
         - m_Guid:
             m_Value0: 15773648004596712403
             m_Value1: 1636532025559798120
@@ -784,7 +845,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 91f386894286af7f39a0911632e3b905
           m_Category: 0
-          m_Index: 51
+          m_Index: 50
         - m_Guid:
             m_Value0: 11117848979551589218
             m_Value1: 8755336399966838552
@@ -792,7 +853,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 62939cf4bd884a9a181f126911348179
           m_Category: 0
-          m_Index: 52
+          m_Index: 51
         - m_Guid:
             m_Value0: 1603290040465752233
             m_Value1: 16544472437143978209
@@ -808,7 +869,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 7ab902d3a87df4bb218c4e73525a2d52
           m_Category: 0
-          m_Index: 53
+          m_Index: 52
         - m_Guid:
             m_Value0: 16524663049732491707
             m_Value1: 14224224401759620115
@@ -816,7 +877,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: bb0954087e6553e5134c53f0ba9866c5
           m_Category: 0
-          m_Index: 54
+          m_Index: 53
         - m_Guid:
             m_Value0: 10979164144784230061
             m_Value1: 13309176501735437544
@@ -832,7 +893,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 5d34a489fbfd67e9b88c9a5e84463c5a
           m_Category: 0
-          m_Index: 55
+          m_Index: 54
         - m_Guid:
             m_Value0: 6344257553877502220
             m_Value1: 1034760926242968195
@@ -840,7 +901,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 0c0975c6a1540b5883922a7c94355c0e
           m_Category: 0
-          m_Index: 56
+          m_Index: 55
         - m_Guid:
             m_Value0: 10551938193629019656
             m_Value1: 17281059920410928602
@@ -850,21 +911,13 @@ MonoBehaviour:
           m_Category: 2
           m_Index: 25
         - m_Guid:
-            m_Value0: 6218075263422969285
-            m_Value1: 17416523393799413697
-          m_HashGuid:
-            serializedVersion: 2
-            Hash: c535f8de810a4b56c1dfb1fdbfebb3f1
-          m_Category: 2
-          m_Index: 26
-        - m_Guid:
             m_Value0: 8026423595714883280
             m_Value1: 828098198279284946
           m_HashGuid:
             serializedVersion: 2
             Hash: d02e6607bc95636fd2e89383ecfe7d0b
           m_Category: 2
-          m_Index: 27
+          m_Index: 26
         - m_Guid:
             m_Value0: 11797628842027076586
             m_Value1: 10385348189892210757
@@ -872,7 +925,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ea4bede0ec98b9a34570459f272b2090
           m_Category: 2
-          m_Index: 28
+          m_Index: 27
         - m_Guid:
             m_Value0: 6050011326997275711
             m_Value1: 7795656500611561685
@@ -880,7 +933,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 3f24c3603ff5f553d5b8eabd48bc2f6c
           m_Category: 2
-          m_Index: 29
+          m_Index: 28
         - m_Guid:
             m_Value0: 9291988883900891167
             m_Value1: 15315314678048956516
@@ -888,7 +941,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 1f80caa9a8c6f38064206f408eed8ad4
           m_Category: 2
-          m_Index: 30
+          m_Index: 29
         - m_Guid:
             m_Value0: 542899255262141419
             m_Value1: 1818204868819656756
@@ -896,7 +949,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: eb5bb90affc3880734a0e1e6b18f3b19
           m_Category: 2
-          m_Index: 31
+          m_Index: 30
         - m_Guid:
             m_Value0: 9162272543427713110
             m_Value1: 5965089807588781684
@@ -904,7 +957,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 56d8529e55ee267f74eea15a9341c852
           m_Category: 2
-          m_Index: 32
+          m_Index: 31
         - m_Guid:
             m_Value0: 11425003709329192823
             m_Value1: 11697387200051049330
@@ -912,7 +965,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 7737166457c48d9e72733edbae7755a2
           m_Category: 2
-          m_Index: 33
+          m_Index: 32
         - m_Guid:
             m_Value0: 5385158403011899319
             m_Value1: 4404814669018010992
@@ -920,7 +973,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: b7efbb2609edbb4a70953f909a0b213d
           m_Category: 2
-          m_Index: 34
+          m_Index: 33
         - m_Guid:
             m_Value0: 11175659496373094567
             m_Value1: 1877743027635462100
@@ -928,7 +981,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: a7080acc19eb179bd49fadbd55150f1a
           m_Category: 2
-          m_Index: 35
+          m_Index: 34
         - m_Guid:
             m_Value0: 11818178855197479405
             m_Value1: 4289088595101531382
@@ -936,7 +989,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ed1114ac0d9b02a4f6bc34495ae7853b
           m_Category: 2
-          m_Index: 36
+          m_Index: 35
         - m_Guid:
             m_Value0: 4074505389207855604
             m_Value1: 14679793068330061633
@@ -944,7 +997,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: f4212657108d8b38410f0ece041ab9cb
           m_Category: 2
-          m_Index: 37
+          m_Index: 36
         - m_Guid:
             m_Value0: 10814157189466994684
             m_Value1: 14120415583577208081
@@ -952,7 +1005,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: fcb76affaa9a1396117502fc28cbf5c3
           m_Category: 2
-          m_Index: 38
+          m_Index: 37
         - m_Guid:
             m_Value0: 8473000656230288850
             m_Value1: 3785835682051613246
@@ -960,7 +1013,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: d20d4278342596753e62af9e7efd8934
           m_Category: 2
-          m_Index: 39
+          m_Index: 38
         - m_Guid:
             m_Value0: 5144513637216274889
             m_Value1: 18318944175708547011
@@ -968,7 +1021,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: c9c96d70e5fb6447c3a7517dabf639fe
           m_Category: 2
-          m_Index: 40
+          m_Index: 39
         - m_Guid:
             m_Value0: 7757367263197199240
             m_Value1: 9647344025685418295
@@ -976,7 +1029,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 88fb1cf36cb4a76b3761f70c4740e285
           m_Category: 2
-          m_Index: 41
+          m_Index: 40
         - m_Guid:
             m_Value0: 8695725815806114969
             m_Value1: 4036906235849167060
@@ -984,7 +1037,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 993c51bb8e6cad78d4505943d5f80538
           m_Category: 2
-          m_Index: 42
+          m_Index: 41
         - m_Guid:
             m_Value0: 4829002006779522586
             m_Value1: 12086278559750096844
@@ -992,7 +1045,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 1aeebd71bd0f0443cc0753725016bba7
           m_Category: 2
-          m_Index: 43
+          m_Index: 42
         - m_Guid:
             m_Value0: 9301315004263786808
             m_Value1: 12418769982625212581
@@ -1000,7 +1053,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 38692745b7e81481a5e8a871805558ac
           m_Category: 2
-          m_Index: 44
+          m_Index: 43
         - m_Guid:
             m_Value0: 11851868640322310677
             m_Value1: 6279594165822946096
@@ -1008,7 +1061,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 15d20007bc4b7aa430fb7d839f992557
           m_Category: 2
-          m_Index: 45
+          m_Index: 44
         - m_Guid:
             m_Value0: 10539456275026266266
             m_Value1: 8972302040609006858
@@ -1016,7 +1069,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 9ac8b346a4ab43920a25032c2b05847c
           m_Category: 2
-          m_Index: 46
+          m_Index: 45
         - m_Guid:
             m_Value0: 2667137732795521314
             m_Value1: 4349136634041535815
@@ -1024,7 +1077,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 2259510aa3930325470dafd7b93c5b3c
           m_Category: 2
-          m_Index: 47
+          m_Index: 46
         - m_Guid:
             m_Value0: 8779776340629812646
             m_Value1: 9338980697550939406
@@ -1032,7 +1085,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: a6759e861008d8790ee5c0e176b99a81
           m_Category: 2
-          m_Index: 48
+          m_Index: 47
         - m_Guid:
             m_Value0: 4929635212325899398
             m_Value1: 7666994378644993340
@@ -1040,7 +1093,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 864cf1761b9569443c350d12c4a2666a
           m_Category: 2
-          m_Index: 49
+          m_Index: 48
         - m_Guid:
             m_Value0: 15455182991860977807
             m_Value1: 4053756994196919927
@@ -1048,7 +1101,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 8f5088c80bd77bd677d6dc2c82d64138
           m_Category: 2
-          m_Index: 50
+          m_Index: 49
         - m_Guid:
             m_Value0: 3515609098644158243
             m_Value1: 4297747688614065369
@@ -1056,7 +1109,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 23f7d045d9f3c930d9f4189ac0aaa43b
           m_Category: 2
-          m_Index: 51
+          m_Index: 50
         - m_Guid:
             m_Value0: 1704323713261724545
             m_Value1: 14629633594939042967
@@ -1064,7 +1117,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: 81633d2763f9a617976c76543ee606cb
           m_Category: 2
-          m_Index: 52
+          m_Index: 51
         - m_Guid:
             m_Value0: 4637337538534772396
             m_Value1: 11998009376935035293
@@ -1072,7 +1125,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ac0ef3efeb215b409dc104ccf57d81a6
           m_Category: 2
-          m_Index: 53
+          m_Index: 52
         - m_Guid:
             m_Value0: 5139211957067130796
             m_Value1: 14251111722067039465
@@ -1080,7 +1133,7 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: ac276dd60b265247e91436089b1ec6c5
           m_Category: 2
-          m_Index: 54
+          m_Index: 53
         - m_Guid:
             m_Value0: 12030686100183417000
             m_Value1: 18289446628520021546
@@ -1088,9 +1141,25 @@ MonoBehaviour:
             serializedVersion: 2
             Hash: a880a94d4495f5a62ace6697ce2ad1fd
           m_Category: 2
+          m_Index: 54
+        - m_Guid:
+            m_Value0: 7413565531901041613
+            m_Value1: 2132629012800374588
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: cd9b0a909246e2663c87a8b9c99e981d
+          m_Category: 0
+          m_Index: 56
+        - m_Guid:
+            m_Value0: 40809924221737410
+            m_Value1: 1975577905569547873
+          m_HashGuid:
+            serializedVersion: 2
+            Hash: c2198cec68fc900061469557a3a96a1b
+          m_Category: 2
           m_Index: 55
         m_EntryPoint:
-          rid: 8271674418125078617
+          rid: 8271674418125078619
         m_Graph:
           rid: 8271674537880584308
     - rid: 8271674418125078607
@@ -1189,43 +1258,6 @@ MonoBehaviour:
       type: {class: 'Constant`1[[System.String, mscorlib]]', ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
       data:
         m_Value: Player
-    - rid: 8271674418125078617
-      type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: Unity.GraphToolkit.Editor}
-      data:
-        m_Guid:
-          m_Value0: 17000000330202734765
-          m_Value1: 14344879059833809683
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: ade041ff3a22eceb136b55a3803f13c7
-        m_Version: 2
-        m_Position: {x: 393.79538, y: 450.05182}
-        m_Title: 
-        m_Tooltip: 
-        m_NodePreviewModel:
-          rid: -2
-        m_State: 0
-        m_InputConstantsById:
-          m_KeyList: []
-          m_ValueList: []
-        m_InputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_OutputPortInfos:
-          expandedPortsById:
-            m_KeyList: []
-            m_ValueList: 
-        m_Collapsed: 0
-        m_CurrentModeIndex: 0
-        m_ElementColor:
-          m_Color: {r: 0, g: 0, b: 0, a: 0}
-          m_HasUserColor: 0
-        m_Node:
-          rid: 8271674418125078618
-    - rid: 8271674418125078618
-      type: {class: StartNode, ns: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor, asm: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor}
-      data: 
     - rid: 8271674418125078619
       type: {class: UserNodeModelImp, ns: Unity.GraphToolkit.Editor.Implementation, asm: Unity.GraphToolkit.Editor}
       data:
@@ -5019,38 +5051,6 @@ MonoBehaviour:
     - rid: 8271674537880584308
       type: {class: VisualNovelDirectorGraph, ns: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor, asm: Unity.GraphToolkit.Samples.VisualNovelDirector.Editor}
       data: 
-    - rid: 8271674537880584309
-      type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
-      data:
-        m_Guid:
-          m_Value0: 6218075263422969285
-          m_Value1: 17416523393799413697
-        m_HashGuid:
-          serializedVersion: 2
-          Hash: c535f8de810a4b56c1dfb1fdbfebb3f1
-        m_Version: 2
-        m_FromPortReference:
-          m_NodeModelGuid:
-            m_Value0: 17000000330202734765
-            m_Value1: 14344879059833809683
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: ade041ff3a22eceb136b55a3803f13c7
-          m_UniqueId: ExecutionPort
-          m_PortDirection: 2
-          m_PortOrientation: 0
-          m_Title: 
-        m_ToPortReference:
-          m_NodeModelGuid:
-            m_Value0: 14695678129024213023
-            m_Value1: 1172116173060865146
-          m_NodeModelHashGuid:
-            serializedVersion: 2
-            Hash: 1f20f7b56589f1cb7a7cc80273314410
-          m_UniqueId: ExecutionPort
-          m_PortDirection: 1
-          m_PortOrientation: 0
-          m_Title: 
     - rid: 8271674537880584310
       type: {class: WireModel, ns: Unity.GraphToolkit.Editor, asm: Unity.GraphToolkit.Internal.Editor}
       data:
